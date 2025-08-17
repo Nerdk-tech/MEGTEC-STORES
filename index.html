@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>𝙈𝙀𝙂𝙏𝙀𝘾 𝙎𝙏𝙊𝙍𝙀𝙎</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      color: white;
+      text-align: center;
+      background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fad0c4, #fbc2eb, #a18cd1);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    header {
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+    }
+    header h1 {
+      font-size: 2.5em;
+      font-weight: 800;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 5px;
+    }
+    .shop {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+    .card h3 {
+      margin: 15px 0 10px;
+      font-size: 1.4em;
+      font-weight: 700;
+    }
+    .price {
+      margin-bottom: 15px;
+      font-size: 1.1em;
+      font-weight: 600;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      color: white;
+      background: #25d366;
+      padding: 10px 15px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      margin: 5px;
+    }
+    .btn:hover {
+      background: #1ebd58;
+    }
+    footer {
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      margin-top: 20px;
+    }
+    footer a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 20px;
+      background: #007bff;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    footer a:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📱 𝙈𝙀𝙂𝙏𝙀𝘾 𝙎𝙏𝙊𝙍𝙀𝙎</h1>
+    <p>Call/WhatsApp: <b>09133501394</b></p>
+  </header>
+
+  <div class="shop">
+
+    <!-- iPhone 11 -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-11-1.jpg" alt="iPhone 11">
+      <h3>iPhone 11</h3>
+      <p class="price">
+        64GB - ₦370,000 <br>
+        128GB - ₦380,000 <br>
+        256GB - ₦410,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2011">Order Now</a>
+    </div>
+
+    <!-- iPhone 11 Pro -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-11-pro-1.jpg" alt="iPhone 11 Pro">
+      <h3>iPhone 11 Pro</h3>
+      <p class="price">
+        64GB - ₦440,000 <br>
+        256GB - ₦490,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2011%20Pro">Order Now</a>
+    </div>
+
+    <!-- iPhone 11 Pro Max -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-11-pro-max-1.jpg" alt="iPhone 11 Pro Max">
+      <h3>iPhone 11 Pro Max</h3>
+      <p class="price">
+        64GB - ₦500,000 <br>
+        256GB - ₦535,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2011%20Pro%20Max">Order Now</a>
+    </div>
+
+    <!-- iPhone 12 -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-12-0.jpg" alt="iPhone 12">
+      <h3>iPhone 12</h3>
+      <p class="price">
+        64GB - ₦430,000 <br>
+        128GB - ₦450,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2012">Order Now</a>
+    </div>
+
+    <!-- iPhone 12 Pro -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-12-pro-1.jpg" alt="iPhone 12 Pro">
+      <h3>iPhone 12 Pro</h3>
+      <p class="price">
+        128GB - ₦540,000 <br>
+        256GB - ₦580,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2012%20Pro">Order Now</a>
+    </div>
+
+    <!-- iPhone 12 Pro Max -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-12-pro-max-1.jpg" alt="iPhone 12 Pro Max">
+      <h3>iPhone 12 Pro Max</h3>
+      <p class="price">
+        128GB - ₦650,000 <br>
+        256GB - ₦690,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2012%20Pro%20Max">Order Now</a>
+    </div>
+
+    <!-- iPhone 13 -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-13-01.jpg" alt="iPhone 13">
+      <h3>iPhone 13</h3>
+      <p class="price">
+        128GB - ₦565,000 <br>
+        256GB - ₦585,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2013">Order Now</a>
+    </div>
+
+    <!-- iPhone 13 Pro -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-13-pro-1.jpg" alt="iPhone 13 Pro">
+      <h3>iPhone 13 Pro</h3>
+      <p class="price">
+        128GB - ₦710,000 <br>
+        256GB - ₦755,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2013%20Pro">Order Now</a>
+    </div>
+
+    <!-- iPhone 13 Pro Max -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-13-pro-max-1.jpg" alt="iPhone 13 Pro Max">
+      <h3>iPhone 13 Pro Max</h3>
+      <p class="price">
+        128GB - ₦780,000 <br>
+        256GB - ₦830,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2013%20Pro%20Max">Order Now</a>
+    </div>
+
+    <!-- iPhone 14 -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-1.jpg" alt="iPhone 14">
+      <h3>iPhone 14</h3>
+      <p class="price">
+        128GB - ₦685,000 <br>
+        256GB - ₦730,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2014">Order Now</a>
+    </div>
+
+    <!-- iPhone 14 Plus -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-plus-1.jpg" alt="iPhone 14 Plus">
+      <h3>iPhone 14 Plus</h3>
+      <p class="price">
+        128GB - ₦730,000 <br>
+        256GB - ₦770,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2014%20Plus">Order Now</a>
+    </div>
+
+    <!-- iPhone 14 Pro -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-pro-1.jpg" alt="iPhone 14 Pro">
+      <h3>iPhone 14 Pro</h3>
+      <p class="price">
+        128GB - ₦900,000 <br>
+        256GB - ₦950,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2014%20Pro">Order Now</a>
+    </div>
+
+    <!-- iPhone 14 Pro Max -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-pro-max-1.jpg" alt="iPhone 14 Pro Max">
+      <h3>iPhone 14 Pro Max</h3>
+      <p class="price">
+        128GB - ₦1,050,000 <br>
+        256GB - ₦1,080,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2014%20Pro%20Max">Order Now</a>
+    </div>
+
+    <!-- iPhone 15 -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-1.jpg" alt="iPhone 15">
+      <h3>iPhone 15</h3>
+      <p class="price">
+        128GB - ₦920,000 <br>
+        256GB - ₦980,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2015">Order Now</a>
+    </div>
+
+    <!-- iPhone 15 Pro -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-1.jpg" alt="iPhone 15 Pro">
+      <h3>iPhone 15 Pro</h3>
+      <p class="price">
+        256GB - ₦1,180,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2015%20Pro">Order Now</a>
+    </div>
+
+    <!-- iPhone 15 Pro Max -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-max-1.jpg" alt="iPhone 15 Pro Max">
+      <h3>iPhone 15 Pro Max</h3>
+      <p class="price">
+        256GB - ₦1,350,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2015%20Pro%20Max">Order Now</a>
+    </div>
+
+    <!-- iPhone 16 -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-1.jpg" alt="iPhone 16">
+      <h3>iPhone 16</h3>
+      <p class="price">
+        128GB - ₦1,090,000 <br>
+        256GB - ₦1,230,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2016">Order Now</a>
+    </div>
+
+    <!-- iPhone 16 Plus -->
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-plus-1.jpg" alt="iPhone 16 Plus">
+      <h3>iPhone 16 Plus</h3>
+      <p class="price">
+        256GB - ₦1,280,000
+      </p>
+      <a class="btn" href="https://wa.me/2349133501394?text=I%20want%20iPhone%2016%20Plus">Order Now</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2024 𝙈𝙀𝙂𝙏𝙀𝘾 𝙎𝙏𝙊𝙍𝙀𝙎. All rights reserved.</p>
+    <a href="https://wa.me/2349133501394?text=Hello%20MEGTEC,%20I%20want%20to%20make%20an%20enquiry">📩 Contact Us</a>
+  </footer>
+
+</body>
+</html>
